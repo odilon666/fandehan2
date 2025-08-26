@@ -1,0 +1,386 @@
+2025-08-20 12:07:11:711 [32minfo[39m: [32mServeur démarré sur le port 3000[39m
+2025-08-20 12:07:11:711 [32minfo[39m: [32mEnvironnement: undefined[39m
+2025-08-20 12:07:11:711 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 12:07:11:711 [32minfo[39m: [32mConnexion MongoDB réussie[39m
+2025-08-20 12:07:20:720 [32minfo[39m: [32mServeur démarré sur le port 3000[39m
+2025-08-20 12:07:20:720 [32minfo[39m: [32mEnvironnement: undefined[39m
+2025-08-20 12:07:20:720 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 12:07:20:720 [32minfo[39m: [32mConnexion MongoDB réussie[39m
+2025-08-20 12:07:49:749 [32minfo[39m: [32mServeur démarré sur le port 3000[39m
+2025-08-20 12:07:49:749 [32minfo[39m: [32mEnvironnement: undefined[39m
+2025-08-20 12:07:49:749 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 12:07:49:749 [32minfo[39m: [32mConnexion MongoDB réussie[39m
+2025-08-20 12:07:56:756 [32minfo[39m: [32mServeur démarré sur le port 3000[39m
+2025-08-20 12:07:56:756 [32minfo[39m: [32mEnvironnement: undefined[39m
+2025-08-20 12:07:56:756 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 12:07:56:756 [32minfo[39m: [32mConnexion MongoDB réussie[39m
+2025-08-20 12:37:00:370 [32minfo[39m: [32mServeur démarré sur le port 3000[39m
+2025-08-20 12:37:00:370 [32minfo[39m: [32mEnvironnement: undefined[39m
+2025-08-20 12:37:00:370 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 12:37:00:370 [32minfo[39m: [32mConnexion MongoDB réussie[39m
+2025-08-20 12:43:35:4335 [32minfo[39m: [32mServeur démarré sur le port 3000[39m
+2025-08-20 12:43:35:4335 [32minfo[39m: [32mEnvironnement: undefined[39m
+2025-08-20 12:43:35:4335 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 12:43:35:4335 [32minfo[39m: [32mConnexion MongoDB réussie[39m
+2025-08-20 12:45:57:4557 [32minfo[39m: [32mServeur démarré sur le port 3000[39m
+2025-08-20 12:45:57:4557 [32minfo[39m: [32mEnvironnement: undefined[39m
+2025-08-20 12:45:57:4557 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 12:45:57:4557 [32minfo[39m: [32mConnexion MongoDB réussie[39m
+2025-08-20 12:46:29:4629 [32minfo[39m: [32mServeur démarré sur le port 3000[39m
+2025-08-20 12:46:29:4629 [32minfo[39m: [32mEnvironnement: undefined[39m
+2025-08-20 12:46:29:4629 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 12:46:30:4630 [32minfo[39m: [32mConnexion MongoDB réussie[39m
+2025-08-20 12:47:56:4756 [32minfo[39m: [32mServeur démarré sur le port 3000[39m
+2025-08-20 12:47:56:4756 [32minfo[39m: [32mEnvironnement: undefined[39m
+2025-08-20 12:47:56:4756 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 12:47:56:4756 [32minfo[39m: [32mConnexion MongoDB réussie[39m
+2025-08-20 12:50:23:5023 [32minfo[39m: [32mServeur démarré sur le port 3000[39m
+2025-08-20 12:50:23:5023 [32minfo[39m: [32mEnvironnement: undefined[39m
+2025-08-20 12:50:23:5023 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 12:50:23:5023 [32minfo[39m: [32mConnexion MongoDB réussie[39m
+2025-08-20 13:07:02:72 [32minfo[39m: [32mServeur démarré sur le port 3000[39m
+2025-08-20 13:07:02:72 [32minfo[39m: [32mEnvironnement: undefined[39m
+2025-08-20 13:07:02:72 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 13:07:02:72 [32minfo[39m: [32mConnexion MongoDB réussie[39m
+2025-08-20 13:09:57:957 [32minfo[39m: [32mServeur démarré sur le port 3000[39m
+2025-08-20 13:09:57:957 [32minfo[39m: [32mEnvironnement: undefined[39m
+2025-08-20 13:09:57:957 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 13:09:57:957 [32minfo[39m: [32mConnexion MongoDB réussie[39m
+2025-08-20 13:10:27:1027 [32minfo[39m: [32mServeur démarré sur le port 3000[39m
+2025-08-20 13:10:27:1027 [32minfo[39m: [32mEnvironnement: undefined[39m
+2025-08-20 13:10:27:1027 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 13:10:27:1027 [32minfo[39m: [32mConnexion MongoDB réussie[39m
+2025-08-20 13:15:33:1533 [32minfo[39m: [32mServeur démarré sur le port 3000[39m
+2025-08-20 13:15:33:1533 [32minfo[39m: [32mEnvironnement: undefined[39m
+2025-08-20 13:15:33:1533 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 13:15:33:1533 [32minfo[39m: [32mConnexion MongoDB réussie[39m
+2025-08-20 13:32:09:329 [32minfo[39m: [32mServeur démarré sur le port 3000[39m
+2025-08-20 13:32:09:329 [32minfo[39m: [32mEnvironnement: undefined[39m
+2025-08-20 13:32:10:3210 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 13:32:10:3210 [32minfo[39m: [32mConnexion MongoDB réussie[39m
+2025-08-20 13:32:15:3215 [32minfo[39m: [32mServeur démarré sur le port 3000[39m
+2025-08-20 13:32:15:3215 [32minfo[39m: [32mEnvironnement: undefined[39m
+2025-08-20 13:32:15:3215 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 13:32:15:3215 [32minfo[39m: [32mConnexion MongoDB réussie[39m
+2025-08-20 13:33:07:337 [32minfo[39m: [32mSIGINT reçu, arrêt du serveur...[39m
+2025-08-20 13:33:14:3314 [32minfo[39m: [32mServeur démarré sur le port 3000[39m
+2025-08-20 13:33:14:3314 [32minfo[39m: [32mEnvironnement: undefined[39m
+2025-08-20 13:33:14:3314 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 13:33:14:3314 [32minfo[39m: [32mConnexion MongoDB réussie[39m
+2025-08-20 23:54:24:5424 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-20 23:54:24:5424 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-20 23:54:24:5424 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 23:54:24:5424 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-20 23:56:09:569 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-20 23:56:09:569 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-20 23:56:09:569 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-20 23:56:09:569 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-21 00:03:18:318 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-21 00:03:18:318 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-21 00:03:18:318 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-21 00:03:19:319 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-23 11:11:00:110 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-23 11:11:00:110 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-23 11:11:00:110 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-23 11:11:00:110 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-23 11:11:55:1155 [32minfo[39m: [32mSIGINT reçu, arrêt du serveur...[39m
+2025-08-23 11:12:38:1238 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-23 11:12:38:1238 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-23 11:12:38:1238 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-23 11:12:38:1238 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-23 11:18:23:1823 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-23 11:18:23:1823 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-23 11:18:23:1823 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-23 11:18:23:1823 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-23 11:18:43:1843 [32minfo[39m: [32mSIGINT reçu, arrêt du serveur...[39m
+2025-08-23 11:18:50:1850 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-23 11:18:50:1850 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-23 11:18:50:1850 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-23 11:18:50:1850 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-23 12:25:04:254 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-23 12:25:05:255 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-23 12:25:05:255 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-23 12:25:05:255 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-23 20:00:34:034 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-23 20:00:34:034 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-23 20:00:34:034 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-23 20:00:34:034 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-23 20:17:44:1744 [32minfo[39m: [32m::ffff:127.0.0.1 - - [23/Aug/2025:17:17:44 +0000] "GET / HTTP/1.1" 404 41 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:142.0) Gecko/20100101 Firefox/142.0"[39m
+2025-08-23 20:17:44:1744 [32minfo[39m: [32m::ffff:127.0.0.1 - - [23/Aug/2025:17:17:44 +0000] "GET /favicon.ico HTTP/1.1" 404 52 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:142.0) Gecko/20100101 Firefox/142.0"[39m
+2025-08-23 20:18:19:1819 [32minfo[39m: [32mSIGINT reçu, arrêt du serveur...[39m
+2025-08-23 20:24:08:248 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-23 20:24:08:248 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-23 20:24:08:248 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-23 20:24:08:248 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-23 20:37:52:3752 [32minfo[39m: [32m::ffff:127.0.0.1 - - [23/Aug/2025:17:37:52 +0000] "GET /api/health HTTP/1.1" 200 54 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:142.0) Gecko/20100101 Firefox/142.0"[39m
+2025-08-23 20:37:52:3752 [32minfo[39m: [32m::ffff:127.0.0.1 - - [23/Aug/2025:17:37:52 +0000] "GET /favicon.ico HTTP/1.1" 404 52 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:142.0) Gecko/20100101 Firefox/142.0"[39m
+2025-08-23 21:05:53:553 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-23 21:05:53:553 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-23 21:05:53:553 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-23 21:05:53:553 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-23 21:24:28:2428 [32minfo[39m: [32mSIGINT reçu, arrêt du serveur...[39m
+2025-08-23 21:24:56:2456 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-23 21:24:56:2456 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-23 21:24:56:2456 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-23 21:24:56:2456 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-24 12:40:25:4025 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-24 12:40:25:4025 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-24 12:40:25:4025 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-24 12:40:25:4025 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-24 13:18:24:1824 [32minfo[39m: [32m::1 - - [24/Aug/2025:10:18:24 +0000] "POST /api/auth/login HTTP/1.1" 400 182 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-24 13:19:07:197 [32minfo[39m: [32m::1 - - [24/Aug/2025:10:19:07 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-24 14:03:56:356 [32minfo[39m: [32m::1 - - [24/Aug/2025:11:03:56 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-24 22:16:05:165 [32minfo[39m: [32m::1 - - [24/Aug/2025:19:16:05 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-24 22:16:10:1610 [32minfo[39m: [32m::1 - - [24/Aug/2025:19:16:10 +0000] "POST /api/auth/login HTTP/1.1" 400 182 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-24 22:16:12:1612 [32minfo[39m: [32m::1 - - [24/Aug/2025:19:16:12 +0000] "POST /api/auth/login HTTP/1.1" 400 182 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-24 22:16:37:1637 [32minfo[39m: [32m::1 - - [24/Aug/2025:19:16:37 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-24 22:21:56:2156 [32minfo[39m: [32m::1 - - [24/Aug/2025:19:21:56 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 09:08:28:828 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-25 09:08:28:828 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-25 09:08:28:828 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-25 09:08:29:829 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-25 09:39:21:3921 [32minfo[39m: [32m::1 - - [25/Aug/2025:06:39:21 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 10:21:38:2138 [32minfo[39m: [32m::1 - - [25/Aug/2025:07:21:38 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 10:45:21:4521 [32minfo[39m: [32m::1 - - [25/Aug/2025:07:45:21 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 10:45:56:4556 [32minfo[39m: [32m::1 - - [25/Aug/2025:07:45:56 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 11:04:42:442 [32minfo[39m: [32m::1 - - [25/Aug/2025:08:04:42 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 11:19:31:1931 [32minfo[39m: [32m::1 - - [25/Aug/2025:08:19:31 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 11:50:39:5039 [32minfo[39m: [32m::1 - - [25/Aug/2025:08:50:39 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 12:04:54:454 [32minfo[39m: [32m::1 - - [25/Aug/2025:09:04:54 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 12:34:52:3452 [32minfo[39m: [32m::1 - - [25/Aug/2025:09:34:52 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 12:43:20:4320 [32minfo[39m: [32m::1 - - [25/Aug/2025:09:43:20 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 16:14:23:1423 [32minfo[39m: [32m::1 - - [25/Aug/2025:13:14:23 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 16:18:19:1819 [32minfo[39m: [32m::1 - - [25/Aug/2025:13:18:19 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 16:28:57:2857 [32minfo[39m: [32m::1 - - [25/Aug/2025:13:28:57 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 16:35:19:3519 [32minfo[39m: [32m::1 - - [25/Aug/2025:13:35:19 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 16:46:27:4627 [32minfo[39m: [32m::1 - - [25/Aug/2025:13:46:27 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 16:58:52:5852 [32minfo[39m: [32m::1 - - [25/Aug/2025:13:58:52 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 17:27:15:2715 [32minfo[39m: [32m::1 - - [25/Aug/2025:14:27:15 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-25 17:37:20:3720 [32minfo[39m: [32m::1 - - [25/Aug/2025:14:37:20 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 00:08:36:836 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 00:08:36:836 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-26 00:08:36:836 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 00:08:37:837 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 00:09:32:932 [32minfo[39m: [32m::1 - - [25/Aug/2025:21:09:32 +0000] "GET / HTTP/1.1" 404 41 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 00:09:32:932 [32minfo[39m: [32m::1 - - [25/Aug/2025:21:09:32 +0000] "GET /favicon.ico HTTP/1.1" 404 52 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 00:13:24:1324 [32minfo[39m: [32m::1 - - [25/Aug/2025:21:13:24 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 00:19:52:1952 [32minfo[39m: [32m::1 - - [25/Aug/2025:21:19:52 +0000] "POST /api/auth/register HTTP/1.1" 400 182 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 00:20:04:204 [32minfo[39m: [32m::1 - - [25/Aug/2025:21:20:04 +0000] "POST /api/auth/register HTTP/1.1" 400 182 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 00:22:00:220 [32minfo[39m: [32m::1 - - [25/Aug/2025:21:22:00 +0000] "POST /api/auth/register HTTP/1.1" 400 181 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 00:24:10:2410 [32minfo[39m: [32mSIGINT reçu, arrêt du serveur...[39m
+2025-08-26 00:24:20:2420 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 00:24:20:2420 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-26 00:24:20:2420 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 00:24:20:2420 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 00:25:38:2538 [32minfo[39m: [32m::1 - - [25/Aug/2025:21:25:38 +0000] "POST /api/auth/register HTTP/1.1" 400 181 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 00:25:43:2543 [32minfo[39m: [32m::1 - - [25/Aug/2025:21:25:43 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 00:27:05:275 [32minfo[39m: [32m::1 - - [25/Aug/2025:21:27:05 +0000] "POST /api/auth/register HTTP/1.1" 400 181 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 00:35:53:3553 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 00:35:53:3553 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-26 00:35:53:3553 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 00:35:53:3553 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 00:38:35:3835 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 00:38:35:3835 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-26 00:38:35:3835 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 00:38:35:3835 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 00:38:39:3839 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 00:38:39:3839 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-26 00:38:39:3839 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 00:38:39:3839 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 00:38:43:3843 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 00:38:43:3843 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-26 00:38:43:3843 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 00:38:43:3843 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 00:38:54:3854 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 00:38:54:3854 [32minfo[39m: [32m🌍 Environnement: undefined[39m
+2025-08-26 00:38:54:3854 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 00:38:54:3854 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 00:40:47:4047 [31merror[39m: [31mErreur lors de l'envoi d'email: connect ECONNREFUSED 127.0.0.1:587[39m
+2025-08-26 00:40:47:4047 [31merror[39m: [31mErreur d'envoi email vérification: connect ECONNREFUSED 127.0.0.1:587[39m
+2025-08-26 00:40:47:4047 [31merror[39m: [31mErreur inscription: secretOrPrivateKey must have a value[39m
+2025-08-26 00:40:47:4047 [32minfo[39m: [32m::1 - - [25/Aug/2025:21:40:47 +0000] "POST /api/auth/register HTTP/1.1" 500 67 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 00:41:26:4126 [32minfo[39m: [32m::1 - - [25/Aug/2025:21:41:26 +0000] "POST /api/auth/register HTTP/1.1" 400 68 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 00:42:12:4212 [31merror[39m: [31mErreur lors de l'envoi d'email: connect ECONNREFUSED 127.0.0.1:587[39m
+2025-08-26 00:42:12:4212 [31merror[39m: [31mErreur d'envoi email vérification: connect ECONNREFUSED 127.0.0.1:587[39m
+2025-08-26 00:42:12:4212 [31merror[39m: [31mErreur inscription: secretOrPrivateKey must have a value[39m
+2025-08-26 00:42:12:4212 [32minfo[39m: [32m::1 - - [25/Aug/2025:21:42:12 +0000] "POST /api/auth/register HTTP/1.1" 500 67 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 00:45:47:4547 [32minfo[39m: [32mSIGINT reçu, arrêt du serveur...[39m
+2025-08-26 00:49:12:4912 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 00:49:12:4912 [32minfo[39m: [32m🌍 Environnement: development[39m
+2025-08-26 00:49:12:4912 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 00:49:12:4912 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 00:50:57:5057 [31merror[39m: [31mErreur lors de l'envoi d'email: connect ECONNREFUSED 127.0.0.1:587[39m
+2025-08-26 00:50:57:5057 [31merror[39m: [31mErreur d'envoi email vérification: connect ECONNREFUSED 127.0.0.1:587[39m
+2025-08-26 00:50:57:5057 [32minfo[39m: [32m::1 - - [25/Aug/2025:21:50:57 +0000] "POST /api/auth/register HTTP/1.1" 201 684 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 00:50:58:5058 [32minfo[39m: [32m::1 - - [25/Aug/2025:21:50:58 +0000] "GET /api/equipment?status=available HTTP/1.1" 200 84 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 00:50:58:5058 [32minfo[39m: [32m::1 - - [25/Aug/2025:21:50:58 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 01:00:48:048 [32minfo[39m: [32m::1 - - [25/Aug/2025:22:00:48 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 01:00:48:048 [32minfo[39m: [32m::1 - - [25/Aug/2025:22:00:48 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 01:00:54:054 [32minfo[39m: [32m::1 - - [25/Aug/2025:22:00:54 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 01:00:54:054 [32minfo[39m: [32m::1 - - [25/Aug/2025:22:00:54 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 01:03:01:31 [31merror[39m: [31mErreur lors de l'envoi d'email: connect ECONNREFUSED 127.0.0.1:587[39m
+2025-08-26 01:03:01:31 [31merror[39m: [31mErreur d'envoi email vérification: connect ECONNREFUSED 127.0.0.1:587[39m
+2025-08-26 01:03:01:31 [32minfo[39m: [32m::1 - - [25/Aug/2025:22:03:01 +0000] "POST /api/auth/register HTTP/1.1" 201 686 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 01:03:01:31 [32minfo[39m: [32m::1 - - [25/Aug/2025:22:03:01 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 01:03:01:31 [32minfo[39m: [32m::1 - - [25/Aug/2025:22:03:01 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 01:26:09:269 [32minfo[39m: [32m::1 - - [25/Aug/2025:22:26:09 +0000] "POST /api/auth/login HTTP/1.1" 200 667 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 01:26:09:269 [32minfo[39m: [32m::1 - - [25/Aug/2025:22:26:09 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 01:26:09:269 [32minfo[39m: [32m::1 - - [25/Aug/2025:22:26:09 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 01:39:35:3935 [31merror[39m: [31mErreur lors de l'envoi d'email: connect ECONNREFUSED 127.0.0.1:587[39m
+2025-08-26 01:39:35:3935 [31merror[39m: [31mErreur d'envoi email vérification: connect ECONNREFUSED 127.0.0.1:587[39m
+2025-08-26 01:39:35:3935 [32minfo[39m: [32m::1 - - [25/Aug/2025:22:39:35 +0000] "POST /api/auth/register HTTP/1.1" 201 684 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 01:39:35:3935 [32minfo[39m: [32m::1 - - [25/Aug/2025:22:39:35 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 01:39:35:3935 [32minfo[39m: [32m::1 - - [25/Aug/2025:22:39:35 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 02:15:18:1518 [32minfo[39m: [32m::1 - - [25/Aug/2025:23:15:18 +0000] "POST /api/auth/login HTTP/1.1" 200 663 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 02:16:20:1620 [32minfo[39m: [32m::1 - - [25/Aug/2025:23:16:20 +0000] "GET /api/support/messages HTTP/1.1" 400 26 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 02:16:20:1620 [32minfo[39m: [32m::1 - - [25/Aug/2025:23:16:20 +0000] "GET /api/support/messages HTTP/1.1" 400 26 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 02:16:41:1641 [32minfo[39m: [32m::1 - - [25/Aug/2025:23:16:41 +0000] "GET /api/auth/me HTTP/1.1" 200 425 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 02:16:41:1641 [32minfo[39m: [32m::1 - - [25/Aug/2025:23:16:41 +0000] "GET /api/auth/me HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 02:17:26:1726 [32minfo[39m: [32m::1 - - [25/Aug/2025:23:17:26 +0000] "POST /api/auth/login HTTP/1.1" 200 663 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 02:47:26:4726 [32minfo[39m: [32m::1 - - [25/Aug/2025:23:47:26 +0000] "GET /api/auth/me HTTP/1.1" 200 425 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 02:47:26:4726 [32minfo[39m: [32m::1 - - [25/Aug/2025:23:47:26 +0000] "GET /api/auth/me HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 02:48:53:4853 [32minfo[39m: [32m::1 - - [25/Aug/2025:23:48:53 +0000] "POST /api/auth/login HTTP/1.1" 200 667 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 02:48:53:4853 [32minfo[39m: [32m::1 - - [25/Aug/2025:23:48:53 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 02:48:53:4853 [32minfo[39m: [32m::1 - - [25/Aug/2025:23:48:53 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 02:50:05:505 [32minfo[39m: [32m::1 - - [25/Aug/2025:23:50:05 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 02:50:05:505 [32minfo[39m: [32m::1 - - [25/Aug/2025:23:50:05 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 02:50:29:5029 [32minfo[39m: [32m::1 - - [25/Aug/2025:23:50:29 +0000] "GET /api/auth/me HTTP/1.1" 200 428 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 02:50:29:5029 [32minfo[39m: [32m::1 - - [25/Aug/2025:23:50:29 +0000] "GET /api/auth/me HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 02:51:05:515 [32minfo[39m: [32mSIGINT reçu, arrêt du serveur...[39m
+2025-08-26 09:59:50:5950 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 09:59:50:5950 [32minfo[39m: [32m🌍 Environnement: development[39m
+2025-08-26 09:59:50:5950 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 09:59:50:5950 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 10:01:45:145 [32minfo[39m: [32m::1 - - [26/Aug/2025:07:01:45 +0000] "GET /api/auth/me HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 10:01:45:145 [32minfo[39m: [32m::1 - - [26/Aug/2025:07:01:45 +0000] "GET /api/auth/me HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 10:02:42:242 [31merror[39m: [31mErreur lors de l'envoi d'email: connect ECONNREFUSED 127.0.0.1:587[39m
+2025-08-26 10:02:42:242 [31merror[39m: [31mErreur d'envoi email vérification: connect ECONNREFUSED 127.0.0.1:587[39m
+2025-08-26 10:02:42:242 [32minfo[39m: [32m::1 - - [26/Aug/2025:07:02:42 +0000] "POST /api/auth/register HTTP/1.1" 201 683 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 10:02:42:242 [32minfo[39m: [32m::1 - - [26/Aug/2025:07:02:42 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 10:02:42:242 [32minfo[39m: [32m::1 - - [26/Aug/2025:07:02:42 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 10:06:25:625 [32minfo[39m: [32m::1 - - [26/Aug/2025:07:06:25 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 10:06:25:625 [32minfo[39m: [32m::1 - - [26/Aug/2025:07:06:25 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 10:07:28:728 [32minfo[39m: [32m::1 - - [26/Aug/2025:07:07:28 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 10:07:28:728 [32minfo[39m: [32m::1 - - [26/Aug/2025:07:07:28 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 10:08:07:87 [32minfo[39m: [32m::1 - - [26/Aug/2025:07:08:07 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 10:12:56:1256 [32minfo[39m: [32m::1 - - [26/Aug/2025:07:12:56 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 10:13:22:1322 [32minfo[39m: [32m::1 - - [26/Aug/2025:07:13:22 +0000] "POST /api/auth/login HTTP/1.1" 200 663 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 10:14:35:1435 [32minfo[39m: [32mSIGINT reçu, arrêt du serveur...[39m
+2025-08-26 10:16:20:1620 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 10:16:20:1620 [32minfo[39m: [32m🌍 Environnement: development[39m
+2025-08-26 10:16:20:1620 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 10:16:20:1620 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 10:55:35:5535 [32minfo[39m: [32mSIGINT reçu, arrêt du serveur...[39m
+2025-08-26 11:00:31:031 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 11:00:31:031 [32minfo[39m: [32m🌍 Environnement: development[39m
+2025-08-26 11:00:31:031 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 11:00:31:031 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 11:01:02:12 [32minfo[39m: [32m::1 - - [26/Aug/2025:08:01:02 +0000] "GET /api/auth/me HTTP/1.1" 200 425 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 11:01:02:12 [32minfo[39m: [32m::1 - - [26/Aug/2025:08:01:02 +0000] "GET /api/auth/me HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 11:01:02:12 [32minfo[39m: [32m::1 - - [26/Aug/2025:08:01:02 +0000] "GET /api/auth/me HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 11:01:02:12 [32minfo[39m: [32m::1 - - [26/Aug/2025:08:01:02 +0000] "GET /api/auth/me HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 11:28:43:2843 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 11:28:43:2843 [32minfo[39m: [32m🌍 Environnement: development[39m
+2025-08-26 11:28:43:2843 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 11:28:43:2843 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 11:32:42:3242 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 11:32:42:3242 [32minfo[39m: [32m🌍 Environnement: development[39m
+2025-08-26 11:32:42:3242 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 11:32:42:3242 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 11:33:47:3347 [32minfo[39m: [32mSIGINT reçu, arrêt du serveur...[39m
+2025-08-26 11:33:56:3356 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 11:33:56:3356 [32minfo[39m: [32m🌍 Environnement: development[39m
+2025-08-26 11:33:56:3356 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 11:33:56:3356 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 11:59:24:5924 [32minfo[39m: [32m::1 - - [26/Aug/2025:08:59:24 +0000] "GET / HTTP/1.1" 404 41 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 11:59:24:5924 [32minfo[39m: [32m::1 - - [26/Aug/2025:08:59:24 +0000] "GET /favicon.ico HTTP/1.1" 404 52 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 14:10:31:1031 [32minfo[39m: [32mSIGINT reçu, arrêt du serveur...[39m
+2025-08-26 14:10:45:1045 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 14:10:45:1045 [32minfo[39m: [32m🌍 Environnement: development[39m
+2025-08-26 14:10:45:1045 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 14:10:45:1045 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 14:25:16:2516 [32minfo[39m: [32m::ffff:127.0.0.1 - - [26/Aug/2025:11:25:16 +0000] "GET /api/auth/register HTTP/1.1" 404 58 "-" "insomnia/11.1.0"[39m
+2025-08-26 14:26:03:263 [32minfo[39m: [32m::ffff:127.0.0.1 - - [26/Aug/2025:11:26:03 +0000] "POST /api/auth/register HTTP/1.1" 400 288 "-" "insomnia/11.1.0"[39m
+2025-08-26 14:33:31:3331 [31merror[39m: [31mErreur lors de l'envoi d'email: connect ECONNREFUSED 127.0.0.1:587[39m
+2025-08-26 14:33:31:3331 [31merror[39m: [31mErreur d'envoi email vérification: connect ECONNREFUSED 127.0.0.1:587[39m
+2025-08-26 14:33:31:3331 [32minfo[39m: [32m::ffff:127.0.0.1 - - [26/Aug/2025:11:33:31 +0000] "POST /api/auth/register HTTP/1.1" 201 686 "-" "insomnia/11.1.0"[39m
+2025-08-26 15:08:01:81 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:08:01 +0000] "POST /api/api/auth/register HTTP/1.1" 404 62 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:18:52:1852 [31merror[39m: [31mErreur lors de l'envoi d'email: connect ECONNREFUSED 127.0.0.1:587[39m
+2025-08-26 15:18:52:1852 [31merror[39m: [31mErreur d'envoi email vérification: connect ECONNREFUSED 127.0.0.1:587[39m
+2025-08-26 15:18:52:1852 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:18:52 +0000] "POST /api/auth/register HTTP/1.1" 201 685 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:18:53:1853 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:18:53 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:18:53:1853 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:18:53 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:22:16:2216 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:22:16 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:22:16:2216 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:22:16 +0000] "GET /api/equipment?status=available HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:25:39:2539 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:25:39 +0000] "POST /api/auth/login HTTP/1.1" 200 663 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:25:48:2548 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:25:48 +0000] "GET /api/api/users?page=1&limit=50 HTTP/1.1" 404 70 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:25:48:2548 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:25:48 +0000] "GET /api/api/users?page=1&limit=50 HTTP/1.1" 404 70 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:26:14:2614 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:26:14 +0000] "GET /api/api/users?page=1&limit=50 HTTP/1.1" 404 70 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:26:14:2614 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:26:14 +0000] "GET /api/api/users?page=1&limit=50 HTTP/1.1" 404 70 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:26:27:2627 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:26:27 +0000] "GET /api/api/users?page=1&limit=50 HTTP/1.1" 404 70 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:26:27:2627 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:26:27 +0000] "GET /api/api/users?page=1&limit=50 HTTP/1.1" 404 70 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:26:33:2633 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:26:33 +0000] "GET /api/api/users?page=1&limit=50 HTTP/1.1" 404 70 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:26:33:2633 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:26:33 +0000] "GET /api/api/users?page=1&limit=50 HTTP/1.1" 404 70 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:26:36:2636 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:26:36 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:26:36:2636 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:26:36 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:27:03:273 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:27:03 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:27:03:273 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:27:03 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:27:06:276 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:27:06 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:28:01:281 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:28:01 +0000] "POST /api/auth/login HTTP/1.1" 200 663 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:36:47:3647 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:36:47 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:36:47:3647 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:36:47 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:36:47:3647 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:36:47 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:43:59:4359 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:43:59 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:43:59:4359 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:43:59 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:44:04:444 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:44:04 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:45:40:4540 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:45:40 +0000] "POST /api/auth/login HTTP/1.1" 401 61 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:45:40:4540 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:45:40 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:45:40:4540 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:45:40 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:48:43:4843 [32minfo[39m: [32m::ffff:127.0.0.1 - - [26/Aug/2025:12:48:43 +0000] "POST /api/auth/login HTTP/1.1" 200 663 "-" "insomnia/11.1.0"[39m
+2025-08-26 15:49:51:4951 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:49:51 +0000] "POST /api/auth/login HTTP/1.1" 200 663 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:56:53:5653 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:56:53 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:56:58:5658 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:56:58 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:57:55:5755 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:57:55 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:57:55:5755 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:57:55 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:57:57:5757 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:57:57 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:57:57:5757 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:57:57 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:58:22:5822 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:58:22 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:58:22:5822 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:58:22 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:58:24:5824 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:58:24 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:59:34:5934 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:59:34 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 15:59:34:5934 [32minfo[39m: [32m::1 - - [26/Aug/2025:12:59:34 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 16:01:46:146 [32minfo[39m: [32m::1 - - [26/Aug/2025:13:01:46 +0000] "POST /api/auth/login HTTP/1.1" 200 663 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 16:07:54:754 [32minfo[39m: [32m::1 - - [26/Aug/2025:13:07:54 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 16:07:54:754 [32minfo[39m: [32m::1 - - [26/Aug/2025:13:07:54 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 16:07:54:754 [32minfo[39m: [32m::1 - - [26/Aug/2025:13:07:54 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 16:13:51:1351 [32minfo[39m: [32m::1 - - [26/Aug/2025:13:13:51 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 16:13:51:1351 [32minfo[39m: [32m::1 - - [26/Aug/2025:13:13:51 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 16:13:52:1352 [32minfo[39m: [32m::1 - - [26/Aug/2025:13:13:52 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 16:13:52:1352 [32minfo[39m: [32m::1 - - [26/Aug/2025:13:13:52 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 16:15:20:1520 [32minfo[39m: [32mSIGINT reçu, arrêt du serveur...[39m
+2025-08-26 16:15:27:1527 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 16:15:27:1527 [32minfo[39m: [32m🌍 Environnement: development[39m
+2025-08-26 16:15:27:1527 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 16:15:27:1527 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 16:18:52:1852 [32minfo[39m: [32m::1 - - [26/Aug/2025:13:18:52 +0000] "POST /api/auth/register HTTP/1.1" 400 68 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 16:18:58:1858 [32minfo[39m: [32m::1 - - [26/Aug/2025:13:18:58 +0000] "POST /api/auth/login HTTP/1.1" 200 663 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 16:19:31:1931 [32minfo[39m: [32m::1 - - [26/Aug/2025:13:19:31 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 16:19:35:1935 [32minfo[39m: [32m::1 - - [26/Aug/2025:13:19:35 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 16:19:35:1935 [32minfo[39m: [32m::1 - - [26/Aug/2025:13:19:35 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 16:20:28:2028 [32minfo[39m: [32m::1 - - [26/Aug/2025:13:20:28 +0000] "POST /api/auth/login HTTP/1.1" 200 663 "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 16:20:39:2039 [32minfo[39m: [32m::1 - - [26/Aug/2025:13:20:39 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 16:20:39:2039 [32minfo[39m: [32m::1 - - [26/Aug/2025:13:20:39 +0000] "GET /api/auth/me HTTP/1.1" - - "http://localhost:5173/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"[39m
+2025-08-26 17:13:45:1345 [32minfo[39m: [32mSIGINT reçu, arrêt du serveur...[39m
+2025-08-26 17:14:12:1412 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 17:14:12:1412 [32minfo[39m: [32m🌍 Environnement: development[39m
+2025-08-26 17:14:12:1412 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 17:14:12:1412 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 17:19:01:191 [32minfo[39m: [32m::ffff:127.0.0.1 - - [26/Aug/2025:14:19:01 +0000] "GET /api/auth/me HTTP/1.1" - - "-" "insomnia/11.1.0"[39m
+2025-08-26 17:28:48:2848 [32minfo[39m: [32mSIGINT reçu, arrêt du serveur...[39m
+2025-08-26 17:29:18:2918 [32minfo[39m: [32m🚀 Serveur démarré sur http://localhost:3000[39m
+2025-08-26 17:29:18:2918 [32minfo[39m: [32m🌍 Environnement: development[39m
+2025-08-26 17:29:18:2918 [32minfo[39m: [32mScheduler démarré avec succès[39m
+2025-08-26 17:29:18:2918 [32minfo[39m: [32m✅ Connexion MongoDB réussie[39m
+2025-08-26 17:34:59:3459 [32minfo[39m: [32m::ffff:127.0.0.1 - - [26/Aug/2025:14:34:59 +0000] "POST /api/auth/login HTTP/1.1" 200 663 "-" "insomnia/11.1.0"[39m
+2025-08-26 17:37:20:3720 [32minfo[39m: [32m::ffff:127.0.0.1 - - [26/Aug/2025:14:37:20 +0000] "GET /api/auth/me HTTP/1.1" - - "-" "insomnia/11.1.0"[39m
+2025-08-26 17:38:13:3813 [32minfo[39m: [32m::ffff:127.0.0.1 - - [26/Aug/2025:14:38:13 +0000] "GET /api/auth/me HTTP/1.1" - - "-" "insomnia/11.1.0"[39m
