@@ -18,9 +18,13 @@ export default function UserReservations() {
     try {
       setLoading(true);
       const data = await reservationService.getAll();
-      setReservations(data.reservations || []);
+      if (data.success) {
+        setReservations(data.reservations || []);
+      } else {
+        throw new Error(data.error || "Erreur lors du chargement");
+      }
     } catch (err) {
-      setError("Erreur lors du chargement des réservations");
+      setError(err.response?.data?.error || err.message || "Erreur lors du chargement des réservations");
       console.error(err);
     } finally {
       setLoading(false);

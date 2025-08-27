@@ -64,13 +64,14 @@ router.get('/', async (req, res) => {
     ]);
 
     res.json({
+      success: true,
       equipment,
       pagination: { page: parseInt(page), limit: parseInt(limit), total, pages: Math.ceil(total / parseInt(limit)) },
       filters: stats[0] || {}
     });
   } catch (error) {
     logger.error('Erreur récupération équipements:', error);
-    res.status(500).json({ error: 'Erreur serveur' });
+    res.status(500).json({ success: false, error: 'Erreur serveur' });
   }
 });
 

@@ -16,6 +16,8 @@ export const AuthProvider = ({ children }) => {
   const validateToken = async () => {
     if (token) {
       try {
+        // Configurer le header Authorization pour cette requête
+        API.defaults.headers.common['Authorization'] = `Bearer ${token}`;
         const response = await API.get("/auth/me");
         if (response.data.success) {
           setUser(response.data.data);
@@ -25,6 +27,7 @@ export const AuthProvider = ({ children }) => {
       } catch (err) {
         console.error("Token validation error:", err);
         localStorage.removeItem("token");
+        delete API.defaults.headers.common['Authorization'];
         setToken(null);
         setUser(null);
       }
@@ -37,14 +40,13 @@ export const AuthProvider = ({ children }) => {
     validateToken();
   }, []);
 
-  // Mettre à jour l'intercepteur API avec le token actuel
+  // Mettre à jour le header Authorization quand le token change
   useEffect(() => {
-    API.interceptors.request.use((config) => {
-      if (token) {
-        config.headers.Authorization = `Bearer ${token}`;
-      }
-      return config;
-    });
+    if (token) {
+      API.defaults.headers.common['Authorization'] = `Bearer ${token}`;
+    } else {
+      delete API.defaults.headers.common['Authorization'];
+    }
   }, [token]);
 
   const login = async (email, password) => {
@@ -52,6 +54,10 @@ export const AuthProvider = ({ children }) => {
     setLoading(true);
     try {
       const res = await API.post("/auth/login", { email, password });
+      if (!res.data.success) {
+        throw new Error(res.data.message || "Erreur de connexion");
+      }
+      
       const { token: newToken, data } = res.data;
       
       localStorage.setItem("token", newToken);
@@ -80,6 +86,10 @@ export const AuthProvider = ({ children }) => {
     setLoading(true);
     try {
       const res = await API.post("/auth/register", userData);
+      if (!res.data.success) {
+        throw new Error(res.data.message || "Erreur d'inscription");
+      }
+      
       const { token: newToken, data } = res.data;
       
       localStorage.setItem("token", newToken);
@@ -99,6 +109,7 @@ export const AuthProvider = ({ children }) => {
 
   const logout = () => {
     localStorage.removeItem("token");
+    delete API.defaults.headers.common['Authorization'];
     setToken(null);
     setUser(null);
     navigate("/login-test");

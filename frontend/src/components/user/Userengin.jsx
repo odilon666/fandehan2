@@ -61,10 +61,14 @@ export default function UserEngines() {
       });
 
       const data = await equipmentService.getAll(params);
-      setEngines(data.equipment || []);
+      if (data.success) {
+        setEngines(data.equipment || []);
+      } else {
+        throw new Error(data.error || "Erreur lors du chargement");
+      }
       setError("");
     } catch (err) {
-      setError("Erreur lors du chargement des équipements");
+      setError(err.response?.data?.error || err.message || "Erreur lors du chargement des équipements");
       console.error(err);
     } finally {
       setLoading(false);

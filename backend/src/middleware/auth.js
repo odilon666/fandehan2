@@ -2,13 +2,14 @@ const jwt = require("jsonwebtoken");
 const User = require("../models/User");
 const logger = require("../utils/logger");
 
-// Middleware d'authentification avec option pour sélectionner les champs
-const authenticate = (selectFields = "-password") => async (req, res, next) => {
+// Middleware d'authentification
+const authenticate = async (req, res, next) => {
   try {
     const authHeader = req.headers.authorization;
 
     if (!authHeader || !authHeader.startsWith("Bearer ")) {
       return res.status(401).json({
+        success: false,
         error: "Token d'authentification requis",
       });
     }
@@ -17,10 +18,11 @@ const authenticate = (selectFields = "-password") => async (req, res, next) => {
 
     try {
       const decoded = jwt.verify(token, process.env.JWT_SECRET);
-      const user = await User.findById(decoded.userId).select(selectFields);
+      const user = await User.findById(decoded.userId).select("-password");
 
       if (!user || !user.isActive) {
         return res.status(401).json({
+          success: false,
           error: "Utilisateur non trouvé ou inactif",
         });
       }
@@ -34,6 +36,7 @@ const authenticate = (selectFields = "-password") => async (req, res, next) => {
         name: jwtError.name,
       });
       return res.status(401).json({
+        success: false,
         error:
           jwtError.name === "TokenExpiredError"
             ? "Token d'authentification expiré"
@@ -43,6 +46,7 @@ const authenticate = (selectFields = "-password") => async (req, res, next) => {
   } catch (error) {
     logger.error("Erreur dans le middleware d'authentification:", error);
     return res.status(500).json({
+      success: false,
       error: "Erreur interne du serveur",
     });
   }
@@ -53,12 +57,14 @@ const authorize = (...roles) => {
   return (req, res, next) => {
     if (!req.user) {
       return res.status(401).json({
+        success: false,
         error: "Authentification requise",
       });
     }
 
     if (!roles.includes(req.user.role)) {
       return res.status(403).json({
+        success: false,
         error: "Accès refusé - permissions insuffisantes",
       });
     }
@@ -71,6 +77,7 @@ const authorize = (...roles) => {
 const authorizeOwner = (req, res, next) => {
   if (!req.user) {
     return res.status(401).json({
+      success: false,
       error: "Authentification requise",
     });
   }
@@ -84,6 +91,7 @@ const authorizeOwner = (req, res, next) => {
   const targetUserId = req.params.userId || req.params.id || req.body.client;
   if (targetUserId && targetUserId.toString() !== req.user._id.toString()) {
     return res.status(403).json({
+      success: false,
       error: "Accès refusé - vous ne pouvez accéder qu'à vos propres données",
     });
   }

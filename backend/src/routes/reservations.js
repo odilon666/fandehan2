@@ -40,12 +40,13 @@ router.get('/', authenticate, async (req, res) => {
     const total = await Reservation.countDocuments(query);
 
     res.json({
+      success: true,
       reservations,
       pagination: { page: parseInt(page), limit: parseInt(limit), total, pages: Math.ceil(total / parseInt(limit)) }
     });
   } catch (error) {
     logger.error('Erreur récupération réservations:', error);
-    res.status(500).json({ error: 'Erreur serveur' });
+    res.status(500).json({ success: false, error: 'Erreur serveur' });
   }
 });
 

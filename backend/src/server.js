@@ -48,9 +48,6 @@ app.use(morgan('combined', { stream: { write: msg => logger.info(msg.trim()) } }
 app.use(express.json({ limit: '10mb' }));
 app.use(express.urlencoded({ extended: true }));
 
-// Webhook Stripe (avant express.json pour raw)
-app.use('/api/payments/webhook', express.raw({ type: 'application/json' }));
-
 // --- Routes ---
 app.use('/api/auth', authRoutes);
 app.use('/api/users', userRoutes);
@@ -60,6 +57,9 @@ app.use('/api/payments', paymentRoutes);
 app.use('/api/maintenance', maintenanceRoutes);
 app.use('/api/reports', reportRoutes);
 app.use('/api/support', supportRoutes);
+
+// Servir les fichiers statiques
+app.use('/uploads', express.static('uploads'));
 
 // Route de test
 app.get('/api/health', (req, res) => {

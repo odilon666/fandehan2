@@ -57,12 +57,13 @@ router.get('/', authenticate, authorize('admin'), async (req, res) => {
     const total = await User.countDocuments(query);
 
     res.json({
+      success: true,
       users,
       pagination: { page: parseInt(page), limit: parseInt(limit), total, pages: Math.ceil(total / parseInt(limit)) }
     });
   } catch (error) {
     logger.error('Erreur lors de la récupération des utilisateurs:', error);
-    res.status(500).json({ error: 'Erreur serveur' });
+    res.status(500).json({ success: false, error: 'Erreur serveur' });
   }
 });
 

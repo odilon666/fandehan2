@@ -5,12 +5,15 @@ const User = require("../models/User");
 const { validate } = require("../middleware/validation");
 const emailService = require("../utils/email");
 const logger = require("../utils/logger");
-const { authenticate } = require("../middleware/auth"); // Importer authenticate
+const { authenticate } = require("../middleware/auth");
 
 const router = express.Router();
 
 // --- Helpers ---
 const generateToken = (userId, role) => {
+  if (!process.env.JWT_SECRET) {
+    throw new Error("JWT_SECRET is not defined");
+  }
   return jwt.sign(
     { userId, role },
     process.env.JWT_SECRET,
